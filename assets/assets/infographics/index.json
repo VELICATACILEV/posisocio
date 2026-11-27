@@ -96,11 +96,11 @@
   {
     "schemaVersion": 1,
     "id": "le-rsa-offrirait-un-niveau-de-vie-similaire-celui-des-travailleurs",
-    "category": "RSA et niveau de vie",
+    "category": "Niveau de vie",
     "title": "Le RSA offrirait un niveau de vie similaire à celui des travailleurs.",
-    "summary": "Dans cette infographie, nous abordons l'impact du RSA dans les caractéristiques socio-démographique des communes à travers l'utilisation de PosiSocio.",
+    "summary": "Dans cette infographie, nous abordons l'impact du RSA dans les caractéristiques socio-démographique des communes.",
     "text1": "Cette idée est répandue : les personnes percevant le RSA et cumulant les aides sociales auraient un niveau de vie similaire à celui des personnes qui travaillent. Bien que cette idée soit déjà réfutée (source), PosiSocio met en évidence une corrélation à l’échelle des communes : une part élevée d’habitants couverts par le RSA est souvent associée à un niveau de vie médian plus faible.",
-    "text2": "Autrement dit, plus la part de la population d’une commune couverte par le RSA est élevée, plus son niveau de vie médian tend à être faible. Ces résultats décrivent des communes et ne permettent pas de conclure sur le niveau de vie individuel des personnes au RSA, ni d’établir un lien de causalité.",
+    "text2": "Résultat du test de Pearson = -0.37 et du test de Spearman = -0.33. \nCes scores démontrent une association modérée et négative : \nAutrement dit, plus la part de la population d’une commune couverte par le RSA est élevée, plus son niveau de vie médian tend à être faible. Ces résultats décrivent des communes et ne permettent pas de conclure sur le niveau de vie individuel des personnes au RSA, ni d’établir un lien de causalité.",
     "source": "Sources : PosiSocio : données communales RSA/PPA et niveau de vie médian. Niveau de vie : Filosofi, INSEE, 2021. Les résultats portent sur des communes, pas sur les individus.",
     "createdAt": "2026-11-27",
     "accentColor": 4281690977,
@@ -116,11 +116,11 @@
       "economicTailFilters": [],
       "culturalTailFilters": [],
       "graphOptions": {
-        "showTrendCurve": true,
+        "showTrendCurve": false,
         "sizePointsByPopulation": true,
         "showMetropolitanCommunes": true,
         "showGeoColors": false,
-        "showAxisLegend": false,
+        "showAxisLegend": true,
         "weightStatisticsByPopulation": false
       },
       "filtersOpen": true,
@@ -182,14 +182,19 @@
       "selectedSwitches": [],
       "departmentHealthAnalysisActive": false,
       "departmentHealthCategory": "aldPrevalence",
-      "departmentHealthRangeLocked": false
+      "departmentHealthRangeLocked": false,
+      "toolViewer": {
+        "type": "rsa-analysis",
+        "enabled": true
+      }
     },
-    "snapshotPath": "assets/infographics/le-rsa-offrirait-un-niveau-de-vie-similaire-celui-des-travailleurs.png"
+    "snapshotPath": "assets/infographics/le-rsa-offrirait-un-niveau-de-vie-similaire-celui-des-travailleurs.png",
+    "toolSnapshotPath": "assets/infographics/le-rsa-offrirait-un-niveau-de-vie-similaire-celui-des-travailleurs-tool.png"
   },
   {
     "schemaVersion": 1,
     "id": "le-vote-serait-une-pratique-individuelle",
-    "category": "Territoires et inégalités",
+    "category": "Pratiques et comportements",
     "title": "Le vote serait une pratique individuelle.",
     "summary": "Les choix électoraux sont personnels, mais leur répartition varie aussi selon les contextes sociaux et économiques des territoires.",
     "text1": "Le vote est souvent présenté comme un choix individuel : chacun sélectionnerait le candidat dont le programme et les valeurs lui correspondent le mieux. Si les choix électoraux étaient entièrement indépendants des contextes collectifs, on ne devrait pas observer de régularités aussi marquées entre les caractéristiques sociales des communes et leurs résultats électoraux.",
@@ -213,7 +218,7 @@
         "sizePointsByPopulation": true,
         "showMetropolitanCommunes": true,
         "showGeoColors": false,
-        "showAxisLegend": false,
+        "showAxisLegend": true,
         "weightStatisticsByPopulation": false
       },
       "filtersOpen": true,
@@ -279,8 +284,13 @@
       "selectedSwitches": [],
       "departmentHealthAnalysisActive": false,
       "departmentHealthCategory": "aldPrevalence",
-      "departmentHealthRangeLocked": false
+      "departmentHealthRangeLocked": false,
+      "toolViewer": {
+        "type": "dominant-election-box",
+        "enabled": true
+      }
     },
-    "snapshotPath": "assets/infographics/le-vote-serait-une-pratique-individuelle.png"
+    "snapshotPath": "assets/infographics/le-vote-serait-une-pratique-individuelle.png",
+    "toolSnapshotPath": "assets/infographics/le-vote-serait-une-pratique-individuelle-tool.png"
   }
 ]
