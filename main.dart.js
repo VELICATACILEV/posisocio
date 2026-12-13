@@ -16069,8 +16069,8 @@ break
 case 4:s=l.a
 s===$&&A.a()
 s=A.c3(s,200)
-r=A.c3(A.aeY(l,B.vg,B.WC),24)
-q=A.c3(A.aeY(l,B.vg,B.ZN),32)
+r=A.c3(A.aeY(l,B.vh,B.WC),24)
+q=A.c3(A.aeY(l,B.vh,B.ZN),32)
 p=A.c3(l.a,10)
 o=A.c3(l.a,12)
 l.d===$&&A.a()
@@ -16080,8 +16080,8 @@ break
 case 5:s=l.a
 s===$&&A.a()
 s=A.c3(A.Hk(s+240),40)
-r=A.c3(A.aeY(l,B.vj,B.a12),24)
-q=A.c3(A.aeY(l,B.vj,B.a15),32)
+r=A.c3(A.aeY(l,B.vk,B.a12),24)
+q=A.c3(A.aeY(l,B.vk,B.a15),32)
 p=A.c3(l.a+15,8)
 o=A.c3(l.a+15,12)
 l.d===$&&A.a()
@@ -16863,7 +16863,7 @@ b0t(a,b,c){if(b!=null&&!b.j(0,B.y))return A.ue(b.b9(A.bcW(c)),a)
 return a},
 bcW(a){var s,r,q,p,o,n
 if(a<0)return 0
-for(s=0;r=B.vh[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.vh[s-1]
+for(s=0;r=B.vi[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.vi[s-1]
 o=p.a
 n=p.b
 return n+(a-o)/(q-o)*(r.b-n)},
@@ -56272,13 +56272,13 @@ l=t.kc
 k=l.a(r.h(0,"economicTailFilters"))
 k=J.b1(k==null?B.bY:k)
 while(k.n()){j=k.gI()
-for(o=0;o<2;++o){i=B.vm[o]
+for(o=0;o<2;++o){i=B.vn[o]
 if(i.b===j)m.E(0,i)}}s.k1=m
 q=A.a5(q)
 m=l.a(r.h(0,"culturalTailFilters"))
 m=J.b1(m==null?B.bY:m)
 while(m.n()){j=m.gI()
-for(o=0;o<2;++o){i=B.vm[o]
+for(o=0;o<2;++o){i=B.vn[o]
 if(i.b===j)q.E(0,i)}}s.k2=q
 q=t.Xw.a(r.h(0,"graphOptions"))
 if(q==null)q=B.kw
@@ -57466,7 +57466,7 @@ k7=m5.gFT().h(0,m4.ay)
 c2={}
 c2.a=null
 if(k7!=null){c2.a=k7
-a3.push(new A.dv(new A.aEm(c2,l9,b6),m0))}a4.push(new A.aD(B.d1,A.bd(a3,B.a5,B.m,B.p),m0))}q.push(new A.e7("other-tools","Autre",B.un,A.b([new A.aD(B.PH,new A.E6(new A.aEn(),new A.aEo(),new A.aEp(l9),new A.aEq(m5),new A.aEr(),m0,t.Xe),m0),new A.e7("geography-circle","Outil d'analyse : G\xe9ographie",B.ut,f7,new A.aEs(l9),new A.aEt(l9),!1),new A.e7("air-pollution","Pollution de l\u2019air",B.ue,e5,new A.aEu(l9),new A.aEw(l9),!1),new A.e7("delinquency-analysis","Outils d\xe9linquance",B.RJ,a4,new A.aEx(l9),new A.aEy(l9),!1),new A.e7("housing-filters","Caract\xe9ristiques du logement",B.RL,A.b([A.Bj(B.R,m0,new A.aEz(l9),B.ahZ,m4.p2),A.Bj(B.R,m0,new A.aEA(l9),B.ahV,m4.p3)],p),m0,new A.aEB(l9),!1)],p),m0,m0,!0))
+a3.push(new A.dv(new A.aEm(c2,l9,b6),m0))}a4.push(new A.aD(B.d1,A.bd(a3,B.a5,B.m,B.p),m0))}q.push(new A.e7("other-tools","Autre",B.un,A.b([new A.aD(B.PH,new A.E6(new A.aEn(),new A.aEo(),new A.aEp(l9),new A.aEq(m5),new A.aEr(),m0,t.Xe),m0),new A.e7("geography-circle","Outil d'analyse : g\xe9ographie",B.ut,f7,new A.aEs(l9),new A.aEt(l9),!1),new A.e7("air-pollution","Pollution de l\u2019air",B.ue,e5,new A.aEu(l9),new A.aEw(l9),!1),new A.e7("delinquency-analysis","Outils d\xe9linquance",B.RJ,a4,new A.aEx(l9),new A.aEy(l9),!1),new A.e7("housing-filters","Caract\xe9ristiques du logement",B.RL,A.b([A.Bj(B.R,m0,new A.aEz(l9),B.ahZ,m4.p2),A.Bj(B.R,m0,new A.aEA(l9),B.ahV,m4.p3)],p),m0,new A.aEB(l9),!1)],p),m0,m0,!0))
 if(d1){m4=m6.f[0]
 m4=A.a2("Niveau de vie : "+(isNaN(m4)?m3:B.c.X(m4,1)+" \u20ac"),m0,m0,m0,m0,m0,m0)
 if(i4==null)a3=m3
@@ -57670,7 +57670,7 @@ l=A.cH(A.a2("D\xe9couvrir PosiSocio \xb7 "+(m+1)+"/4",d,d,d,l,d,d),1)
 m=a0?c:"Disponible \xe0 la fin du chargement"
 o=A.bU(A.b([o,B.dU,l,A.dT(d,d,d,d,d,B.di,d,d,a0?new A.aCa(n):d,d,d,d,d,m,d)],b),B.q,B.m,B.p,0)
 m=n.w
-q=A.a2(B.vx[m].b,d,d,d,q.r,d,d)
+q=A.a2(B.v8[m].b,d,d,d,q.r,d,d)
 r=A.cH(A.b2j(n.f,new A.aCb(r),4,new A.aCc(n)),1)
 l=A.aXo(B.Sh,B.GW,m===0?d:new A.aCd(n))
 k=A.b([],b)
@@ -57712,7 +57712,7 @@ $0(){return this.a.w=this.b},
 $S:0}
 A.aCb.prototype={
 $2(a,b){var s=null
-return A.oJ(new A.aD(B.d0,A.a2(B.vx[b].a,s,s,s,this.a.ok.y,s,s),s),s,B.a7)},
+return A.oJ(new A.aD(B.d0,A.a2(B.v8[b].a,s,s,s,this.a.ok.y,s,s),s),s,B.a7)},
 $S:503}
 A.aCd.prototype={
 $0(){var s=this.a.f,r=t.gQ.a(B.b.gbK(s.f)).gwi()
@@ -61690,7 +61690,7 @@ m===$&&A.a()
 n.R=m+1
 m=n.p2
 m===$&&A.a()
-s=(B.vb[b]+256+1)*2
+s=(B.vc[b]+256+1)*2
 r=m[s]
 m.$flags&2&&A.i(m)
 m[s]=r+1
@@ -61730,7 +61730,7 @@ r=m.y1
 r===$&&A.a()
 p=l[r+s]&255;++s
 if(q===0)m.v4(p,a)
-else{o=B.vb[p]
+else{o=B.vc[p]
 m.v4(o+256+1,a)
 n=B.uY[o]
 if(n!==0)m.h7(p-B.Ue[o],n);--q
@@ -61786,7 +61786,7 @@ if(o<=p)p=o}else{o=m+5
 p=o
 q=0}if(m+4<=p&&s!==-1)n.a2D(s,m,a)
 else if(o===p){n.h7(2+(a?1:0),3)
-n.Wx(B.k8,B.vd)}else{n.h7(4+(a?1:0),3)
+n.Wx(B.k8,B.ve)}else{n.h7(4+(a?1:0),3)
 m=n.R8.b
 m===$&&A.a()
 s=n.RG.b
@@ -67426,7 +67426,7 @@ q=m.y
 m=m.cx
 p=o.gau7()
 o.a.toString
-return new A.Lc(n,r,n,new A.aKS(),n,n,n,n,n,l,B.a3G,q,n,n,B.vu,o.gaug(),m,n,B.afy,s,n,p,n,n,B.o0,!1,!1,n,n,n,new A.uG(o,t.bT))},
+return new A.Lc(n,r,n,new A.aKS(),n,n,n,n,n,l,B.a3G,q,n,n,B.vv,o.gaug(),m,n,B.afy,s,n,p,n,n,B.o0,!1,!1,n,n,n,new A.uG(o,t.bT))},
 O(a){var s,r=this.ajC(a)
 this.a.toString
 s=this.d
@@ -69831,7 +69831,7 @@ return new A.CE(s.d,s.c,null)},
 $S:400}
 A.CE.prototype={
 O(a){var s=null
-return A.b0W(A.b27(B.E,s,s,B.vu,A.b72(),s,new A.aLp(this),s,A.b([new A.xc(this.d,s,s)],t.Ql),!1,s,B.ajV))}}
+return A.b0W(A.b27(B.E,s,s,B.vv,A.b72(),s,new A.aLp(this),s,A.b([new A.xc(this.d,s,s)],t.Ql),!1,s,B.ajV))}}
 A.aLp.prototype={
 $2(a,b){this.a.c.$1(b)
 return!1},
@@ -72257,7 +72257,7 @@ r.toString
 a.$1(r)}},
 akQ(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=this.cE$,f=g.h(0,B.cR)
 A:{if(f instanceof A.x){f=new A.a_(c.$2(f,a),b.$2(f,a))
-break A}if(f==null){f=B.a8S
+break A}if(f==null){f=B.a8R
 break A}f=h}s=f.a
 r=h
 q=f.b
@@ -79996,7 +79996,7 @@ gHJ(){return 14},
 gahl(){return 48},
 gahm(){return 40},
 gUS(){return 52},
-gI8(){return B.vs},
+gI8(){return B.vt},
 gwA(){return 32},
 gwC(){return 52},
 gIi(){return B.ac1},
@@ -84726,8 +84726,8 @@ s=r.a9
 r.fM=s==null?null:s.gBP()
 a.a=!1},
 o7(a,b,c){var s,r,q,p,o=this
-o.le=A.b2R(o.le,B.vt)
-o.km=A.b2R(o.km,B.vt)
+o.le=A.b2R(o.le,B.vu)
+o.km=A.b2R(o.km,B.vu)
 s=o.le
 r=s!=null&&!s.gW(s)
 s=o.km
@@ -88523,7 +88523,7 @@ break A}q=l
 g=q
 if(q){q=B.a9m
 break A}q=!1===g
-if(q){q=B.a9_
+if(q){q=B.a8Z
 break A}q=a}f=q.a
 e=a
 d=q.b
@@ -115990,7 +115990,7 @@ a1.k(0,a2,i)}}}a6.e=a5
 return!1},
 a0b(a,b){var s,r,q,p,o=a.aN(),n=a.aN(),m=a.U(),l=new A.a1a(o,null)
 if(n>13)return l
-s=B.vf[n]
+s=B.vg[n]
 r=m*B.oc[n]
 q=a.d
 if((r>4?a.d=a.U()+b:q)+r>a.c)return l
@@ -118557,7 +118557,7 @@ q=B.d.N(r+7,3)
 p=B.d.N(r*a8+7,3)
 o=A.b([null,null],t.nx)
 n=A.b([0,0,0,0],t.t)
-for(a0=a6>1,m=a6-a4,l=a5,k=0,j=0;k<a9;++k,l+=a7,++a.e){i=B.vw[J.r(a2.a,a2.d++)]
+for(a0=a6>1,m=a6-a4,l=a5,k=0,j=0;k<a9;++k,l+=a7,++a.e){i=B.vx[J.r(a2.a,a2.d++)]
 h=a2.fm(p)
 a2.d=a2.d+(h.c-h.d)
 a1=h.dz()
@@ -118586,7 +118586,7 @@ k=A.b([0,0,0,0],t.t)
 a=a2.a
 j=a.gM(a)
 j.n()
-for(i=0,h=0;i<p;++i,h=e){g=B.vw[J.r(a1.a,a1.d++)]
+for(i=0,h=0;i<p;++i,h=e){g=B.vx[J.r(a1.a,a1.d++)]
 f=a1.fm(o)
 a1.d=a1.d+(f.c-f.d)
 a=f.dz()
@@ -119140,7 +119140,7 @@ a7=c5.Bu()
 a8=B.bF[m][2]
 a9=c6.Bu()
 b0=B.bF[m][3]
-b1=B.vn[n+o&3]
+b1=B.vo[n+o&3]
 b2=b1[0]
 b3=b1[1]
 b4=B.d.N((e.a*d+c.a*b+a.a*a0+a1.a*a2)*b2+(a3.a*a4+a5.a*a6+a7.a*a8+a9.a*b0)*b3,7)
@@ -119188,7 +119188,7 @@ c=e.V(0,new A.hn(d.a*c,d.b*c,d.c*c,d.d*c))
 d=b5.Bw()
 e=B.bF[m][3]
 a0=c.V(0,new A.hn(d.a*e,d.b*e,d.c*e,d.d*e))
-a1=B.vn[n+o&3]
+a1=B.vo[n+o&3]
 e=a1[0]
 d=a1[1]
 a2=B.d.N(a.a*e+a0.a*d,7)
@@ -119451,7 +119451,7 @@ r+=s}},
 Ky(a,b,c){var s,r,q,p,o,n,m,l,k=this
 k.d=0
 for(s=k.a,r=!0;c<s;){while(r){q=k.pH(10)
-p=B.vr[q]
+p=B.vs[q]
 o=B.d.N(p,1)&15
 if(o===12){p=B.kc[(q<<2&12|k.jA(2))>>>0]
 n=B.d.N(p,1)
@@ -119467,7 +119467,7 @@ k.x=s+1
 k.w=0}break}while(!r){p=B.v0[k.jA(4)]
 m=p>>>5&2047
 l=!0
-if(m===100){p=B.v9[k.pH(9)]
+if(m===100){p=B.va[k.pH(9)]
 o=B.d.N(p,1)&15
 m=B.d.N(p,5)&2047
 if(o===12){k.h8(5)
@@ -119517,7 +119517,7 @@ if(!(m<s))break
 a0.Ym(l,k,q)
 i=q[0]
 h=q[1]
-g=B.vo[a0.jA(7)]&255
+g=B.vp[a0.jA(7)]&255
 f=g>>>3&15
 e=g&7
 if(f===0){if(!k){h.toString
@@ -119575,7 +119575,7 @@ if(!(l<s))break
 a4.Ym(k,j,q)
 h=q[0]
 g=q[1]
-f=B.vo[a4.jA(7)]&255
+f=B.vp[a4.jA(7)]&255
 e=f>>>3&15
 d=f&7
 if(e===0){if(!j){g.toString
@@ -119629,7 +119629,7 @@ a4.d=i+1
 o+=r}},
 CI(){var s,r,q,p,o,n,m=this
 for(s=0,r=!0;r;){q=m.pH(10)
-p=B.vr[q]
+p=B.vs[q]
 o=B.d.N(p,1)&15
 if(o===12){p=B.kc[(q<<2&12|m.jA(2))>>>0]
 n=B.d.N(p,1)
@@ -119642,7 +119642,7 @@ if((p&1)===0)r=!1}}return s},
 CH(){var s,r,q,p,o,n,m=this
 for(s=0,r=!1;!r;){q=B.v0[m.jA(4)]
 p=q>>>5&2047
-if(p===100){q=B.v9[m.pH(9)]
+if(p===100){q=B.va[m.pH(9)]
 o=B.d.N(q,1)&15
 n=B.d.N(q,5)
 if(o===12){m.h8(5)
@@ -119769,7 +119769,7 @@ A.YZ.prototype={
 ahZ(a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c=this,b=null,a=A.aR(a1,b,0),a0=a1.aN()
 for(s=c.a,r=0;r<a0;++r){q=a1.aN()
 p=a1.aN()
-o=B.vf[p]
+o=B.vg[p]
 n=B.oc[p]
 m=a1.U()
 if(m*n>4)l=a1.U()
@@ -120795,8 +120795,8 @@ a3.Xq(i,new A.hj(j,o,384,o,!1),c)}}o=n.f
 o===$&&A.a()
 l=A.b4f(p,a5,n.d)
 l.toString
-B.vc[l].$1(r)
-B.vc[l].$1(q)
+B.vd[l].$1(r)
+B.vd[l].$1(q)
 b=new A.hj(j,256,384,256,!1)
 if((o&255)!==0){l=a3.e
 if((o&170)!==0){l===$&&A.a()
@@ -121357,9 +121357,9 @@ s+=3+B.d.c8(8,q)}return s},
 Le(a,b,c,d,e,f){var s,r,q,p,o,n,m,l,k=b[e].a[c]
 for(;e<16;e=s){if(a.ec(k[0])===0)return e
 while(a.ec(k[1])===0){++e
-k=b[B.vv[e]].a[0]
+k=b[B.vw[e]].a[0]
 if(e===16)return 16}s=e+1
-r=b[B.vv[s]].a
+r=b[B.vw[s]].a
 if(a.ec(k[2])===0){k=r[1]
 q=1}else{q=this.aou(a,k)
 k=r[2]}p=B.YC[e]
@@ -121367,8 +121367,8 @@ o=a.b
 o===$&&A.a()
 n=a.VA(B.d.N(o,1))
 o=a.b
-m=B.vq[o]
-a.b=B.vp[o]
+m=B.vr[o]
+a.b=B.vq[o]
 o=a.d
 o===$&&A.a()
 a.d=o-m
@@ -121393,8 +121393,8 @@ B.n.fX(f,0,4,r)}else{q=s.c
 for(i=f.$flags|0,p=0,o=0;o<4;++o,p=k){r=f[o]
 for(n=0;n<4;++n){e=h+n
 m=B.YL[g[e]][r]
-l=B.vl[j.c.ec(m[0])]
-while(l>0)l=B.vl[2*l+j.c.ec(m[l])]
+l=B.vm[j.c.ec(m[0])]
+while(l>0)l=B.vm[2*l+j.c.ec(m[l])]
 r=-l
 g.$flags&2&&A.i(g)
 g[e]=r}k=p+4
@@ -121453,8 +121453,8 @@ return 1}else{n.b=a
 return 0}},
 azO(){var s,r=this,q=r.b
 q===$&&A.a()
-s=B.vq[q]
-r.b=B.vp[q]
+s=B.vr[q]
+r.b=B.vq[q]
 q=r.d
 q===$&&A.a()
 r.d=q-s}}
@@ -126348,7 +126348,7 @@ break
 case 1:s="1.5"
 break
 default:s=null}b.cW(new A.bY("%PDF-"+A.p(s)+"\n"))
-b.cW(B.va)
+b.cW(B.vb)
 b.a9D("https://github.com/DavBfr/dart_pdf")
 r=A.b([],t.wM)
 for(q=i.b,q=A.bQ(q,q.r,A.l(q).c),p=q.$ti.c;q.n();){o=q.d
@@ -126384,7 +126384,7 @@ break
 case 1:n="1.5"
 break
 default:n=null}b.cW(new A.bY("%PDF-"+A.p(n)+"\n"))
-b.cW(B.va)
+b.cW(B.vb)
 b.a9D("https://github.com/DavBfr/dart_pdf")
 m=A.b([],t.wM)
 l=q.b,l=A.bQ(l,l.r,A.l(l).c),k=l.$ti.c
@@ -131867,23 +131867,23 @@ B.alj=new A.p1(0,"auto")
 B.alk=new A.p1(1,"contain")
 B.HD=new A.p1(2,"cover")
 B.TL=s([B.alj,B.alk,B.HD],A.a9("u<p1>"))
-B.a8C=new A.a_("Accueil","/")
+B.a8B=new A.a_("Accueil","/")
 B.a8t=new A.a_("Application","/application")
 B.a9g=new A.a_("Infographies","/infographies")
 B.a8y=new A.a_("Mode d\u2019emploi","/guide")
-B.a8F=new A.a_("M\xe9thode","/methode")
-B.a8M=new A.a_("FAQ","/faq")
-B.a8V=new A.a_("Contact","/contact")
-B.nV=s([B.a8C,B.a8t,B.a9g,B.a8y,B.a8F,B.a8M,B.a8V],A.a9("u<+(o,o)>"))
+B.a8E=new A.a_("M\xe9thode","/methode")
+B.a8L=new A.a_("FAQ","/faq")
+B.a8U=new A.a_("Contact","/contact")
+B.nV=s([B.a8B,B.a8t,B.a9g,B.a8y,B.a8E,B.a8L,B.a8U],A.a9("u<+(o,o)>"))
 B.TM=s([0,100],t.n)
 B.nW=s([0,2,8],t.t)
 B.TN=s([0,4,2,1],t.t)
-B.a8J=new A.t6("L\u2019espace social est une repr\xe9sentation des positions relatives des groupes ou des territoires selon les ressources dont ils disposent. PosiSocio le repr\xe9sente ici \xe0 partir d\u2019indicateurs \xe9conomiques et culturels. Chaque point du graphique correspond \xe0 une commune : il d\xe9crit des donn\xe9es agr\xe9g\xe9es \xe0 l\u2019\xe9chelle communale, et non la situation de chaque personne qui y habite.","Qu\u2019est-ce que l\u2019espace social ?")
-B.a8R=new A.t6("Les indicateurs proviennent de sources statistiques identifi\xe9es, notamment de l\u2019Insee et des r\xe9sultats \xe9lectoraux officiels. Les ann\xe9es de r\xe9f\xe9rence et les sources sont pr\xe9cis\xe9es dans les outils. Comme toute donn\xe9e statistique, ils d\xe9pendent des d\xe9finitions, des m\xe9thodes de collecte et de la disponibilit\xe9 des donn\xe9es. Ils d\xe9crivent des tendances \xe0 l\u2019\xe9chelle des communes et ne permettent pas de conclure sur la situation d\u2019une personne en particulier.","Est-ce que les donn\xe9es sont fiables ?")
+B.a8I=new A.t6("L\u2019espace social est une repr\xe9sentation des positions relatives des groupes ou des territoires selon les ressources dont ils disposent. PosiSocio le repr\xe9sente ici \xe0 partir d\u2019indicateurs \xe9conomiques et culturels. Chaque point du graphique correspond \xe0 une commune : il d\xe9crit des donn\xe9es agr\xe9g\xe9es \xe0 l\u2019\xe9chelle communale, et non la situation de chaque personne qui y habite.","Qu\u2019est-ce que l\u2019espace social ?")
+B.a8Q=new A.t6("Les indicateurs proviennent de sources statistiques identifi\xe9es, notamment de l\u2019Insee et des r\xe9sultats \xe9lectoraux officiels. Les ann\xe9es de r\xe9f\xe9rence et les sources sont pr\xe9cis\xe9es dans les outils. Comme toute donn\xe9e statistique, ils d\xe9pendent des d\xe9finitions, des m\xe9thodes de collecte et de la disponibilit\xe9 des donn\xe9es. Ils d\xe9crivent des tendances \xe0 l\u2019\xe9chelle des communes et ne permettent pas de conclure sur la situation d\u2019une personne en particulier.","Est-ce que les donn\xe9es sont fiables ?")
 B.a98=new A.t6("Une corr\xe9lation indique que deux variables \xe9voluent ensemble selon une certaine tendance. Elle ne d\xe9montre pas que l\u2019une provoque l\u2019autre : leur relation peut d\xe9pendre d\u2019autres facteurs, ou \xeatre due au hasard. Le graphique aide \xe0 observer des relations entre indicateurs, mais ne suffit pas \xe0 \xe9tablir une causalit\xe9.","Qu\u2019est-ce qu\u2019une corr\xe9lation ?")
-B.a8E=new A.t6("La m\xe9diane est la valeur qui partage une s\xe9rie de nombres rang\xe9s dans l\u2019ordre en deux groupes de taille \xe9gale : la moiti\xe9 des valeurs se trouve en dessous et l\u2019autre moiti\xe9 au-dessus. Si la s\xe9rie compte un nombre pair de valeurs, on prend la moyenne des deux valeurs centrales. Contrairement \xe0 la moyenne, la m\xe9diane est peu influenc\xe9e par les valeurs exceptionnellement \xe9lev\xe9es ou faibles.","Qu\u2019est-ce qu\u2019une m\xe9diane ?")
+B.a8D=new A.t6("La m\xe9diane est la valeur qui partage une s\xe9rie de nombres rang\xe9s dans l\u2019ordre en deux groupes de taille \xe9gale : la moiti\xe9 des valeurs se trouve en dessous et l\u2019autre moiti\xe9 au-dessus. Si la s\xe9rie compte un nombre pair de valeurs, on prend la moyenne des deux valeurs centrales. Contrairement \xe0 la moyenne, la m\xe9diane est peu influenc\xe9e par les valeurs exceptionnellement \xe9lev\xe9es ou faibles.","Qu\u2019est-ce qu\u2019une m\xe9diane ?")
 B.a93=new A.t6("Les lignes de rep\xe8re sont plac\xe9es aux m\xe9dianes des indicateurs \xe9conomique et culturel, calcul\xe9es sur l\u2019ensemble des communes du jeu de donn\xe9es. Une m\xe9diane partage les valeurs en deux groupes d\u2019effectifs proches ; elle n\u2019est pas n\xe9cessairement \xe9gale \xe0 50. Les lignes ne se trouvent donc au centre g\xe9om\xe9trique du graphique que si les deux m\xe9dianes valent exactement 50.","Pourquoi les axes du graphique ne sont pas centr\xe9s ?")
-B.TO=s([B.a8J,B.a8R,B.a98,B.a8E,B.a93],A.a9("u<+answer,question(o,o)>"))
+B.TO=s([B.a8I,B.a8Q,B.a98,B.a8D,B.a93],A.a9("u<+answer,question(o,o)>"))
 B.Re=new A.uO(0,"invalid")
 B.Rf=new A.uO(1,"ico")
 B.TQ=s([B.Re,B.Rf,B.ud],A.a9("u<uO>"))
@@ -131913,8 +131913,8 @@ B.v1=s(["rsa-analysis","ifi-analysis","lycee-success-rates","dominant-election-b
 B.V1=s([4,9,14,19],t.t)
 B.a9d=new A.CU("Chaque point repr\xe9sente une commune dans un espace social : en horizontal le niveau de vie et en verticale le niveau de formation. La taille du point varie en fonction de la taille de la population de la commune associ\xe9e. Cliquer sur un point permet d'afficher le nom de la commune.","Lire le graphique")
 B.a9e=new A.CU("Le s\xe9lecteur en haut \xe0 gauche permet de passer d\u2019une vue graphique \xe0 une vue carte. \xc0 droite de ce s\xe9lecteur se trouvent les outils d\u2019affichage rapide. Au-dessus du graphique se trouvent les options du graphique.","Les outils rapides")
-B.a8O=new A.CU("L\u2019Explorer permet de filtrer les communes en fonction de divers param\xe8tres et d\u2019utiliser les outils d\u2019analyse de l\u2019application. La matrice permet de garder deux outils ouverts c\xf4te \xe0 c\xf4te.","Explorer les filtres et les outils")
-B.V5=s([B.a9d,B.a9e,B.a8O],A.a9("u<+detail,title(o,o)>"))
+B.a8N=new A.CU("L\u2019Explorer permet de filtrer les communes en fonction de divers param\xe8tres et d\u2019utiliser les outils d\u2019analyse de l\u2019application. La matrice permet de garder deux outils ouverts c\xf4te \xe0 c\xf4te.","Explorer les filtres et les outils")
+B.V5=s([B.a9d,B.a9e,B.a8N],A.a9("u<+detail,title(o,o)>"))
 B.o6=s([128,128,128,128,128,128,128,128,128,128,128],t.t)
 B.v4=s([B.o6,B.o6,B.o6],t.q)
 B.W0=s([253,136,254,255,228,219,128,128,128,128,128],t.t)
@@ -131941,10 +131941,10 @@ B.Vl=s([1,152,252,255,240,255,128,128,128,128,128],t.t)
 B.a1s=s([177,135,243,255,234,225,128,128,128,128,128],t.t)
 B.YP=s([80,129,211,255,194,224,128,128,128,128,128],t.t)
 B.ZF=s([B.Vl,B.a1s,B.YP],t.q)
-B.v8=s([1,1,255,128,128,128,128,128,128,128,128],t.t)
+B.v9=s([1,1,255,128,128,128,128,128,128,128,128],t.t)
 B.a_8=s([246,1,255,128,128,128,128,128,128,128,128],t.t)
 B.Yt=s([255,128,128,128,128,128,128,128,128,128,128],t.t)
-B.a1H=s([B.v8,B.a_8,B.Yt],t.q)
+B.a1H=s([B.v9,B.a_8,B.Yt],t.q)
 B.Wr=s([B.v4,B.ZG,B.a_J,B.Z0,B.VD,B.WB,B.ZF,B.a1H],t.wX)
 B.a1_=s([198,35,237,223,193,187,162,160,145,155,62],t.t)
 B.W_=s([131,45,198,221,172,176,220,157,252,221,1],t.t)
@@ -132038,7 +132038,7 @@ B.ZX=s([42,80,160,240,162,185,255,205,128,128,128],t.t)
 B.XC=s([B.Ye,B.YW,B.ZX],t.q)
 B.a1z=s([244,1,255,128,128,128,128,128,128,128,128],t.t)
 B.TP=s([238,1,255,128,128,128,128,128,128,128,128],t.t)
-B.a_4=s([B.v8,B.a1z,B.TP],t.q)
+B.a_4=s([B.v9,B.a1z,B.TP],t.q)
 B.U7=s([B.a00,B.a_X,B.a_W,B.a1b,B.a0k,B.Wf,B.XC,B.a_4],t.wX)
 B.V6=s([B.Wr,B.a_V,B.VN,B.U7],t.B1)
 B.a0B=s([137,80,78,71,13,10,26,10],t.Z)
@@ -132102,8 +132102,8 @@ B.W9=s([B.aF,B.h1,B.bh,B.dx,B.av,B.la],A.a9("u<n8>"))
 B.a9b=new A.a_(B.bq,"Pr\xe9sidentielle 2022 T1")
 B.a9j=new A.a_(B.cj,"Pr\xe9sidentielle 2022 T2")
 B.a9h=new A.a_(B.c8,"Pr\xe9sidentielle 2017 T1")
-B.a8H=new A.a_(B.cD,"Pr\xe9sidentielle 2012 T1")
-B.Wa=s([B.a9b,B.a9j,B.a9h,B.a8H],t.cG)
+B.a8G=new A.a_(B.cD,"Pr\xe9sidentielle 2012 T1")
+B.Wa=s([B.a9b,B.a9j,B.a9h,B.a8G],t.cG)
 B.Xz=s([2,1.13276676],t.n)
 B.Uw=s([2.18349805,1.20311921],t.n)
 B.a_Q=s([2.33888662,1.28698796],t.n)
@@ -132125,8 +132125,13 @@ B.Wv=s(["-apple-system","BlinkMacSystemFont"],t.s)
 B.v6=s([0,1,2,3,4,4,5,5,6,6,6,6,7,7,7,7,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,0,0,16,17,18,18,19,19,20,20,20,20,21,21,21,21,22,22,22,22,22,22,22,22,23,23,23,23,23,23,23,23,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29],t.t)
 B.v7=s(["BlinkMacSystemFont"],t.s)
 B.WC=s([18,15,10,12,15,18,15,12,12],t.n)
+B.a9i=new A.xs("L\u2019application est n\xe9e d\u2019une curiosit\xe9 sociologique : les communes se positionnent-elles dans un espace social selon des logiques comparables \xe0 celles \xe9tudi\xe9es par Pierre Bourdieu \xe0 l\u2019\xe9chelle des individus ? Ce sociologue a \xe9tudi\xe9 la fa\xe7on dont ce qui nous rapproche et nous distingue fa\xe7onne nos pratiques. Il a d\xe9montr\xe9 que chaque individu occupe une position dans un \xab espace \xbb selon ses caract\xe9ristiques \xe9conomiques et culturelles, souvent h\xe9rit\xe9es.","L\u2019origine de PosiSocio")
+B.a8Y=new A.xs("Pour explorer cette question, nous avons construit des indicateurs \xe9conomiques et culturels afin d\u2019attribuer un score aux communes et de les positionner. Nous avons mobilis\xe9 les donn\xe9es du recensement de la population et d\u2019autres bases de l\u2019Insee, puis plac\xe9 chaque commune sur un graphique : l\u2019axe horizontal repr\xe9sente la dimension \xe9conomique et l\u2019axe vertical la dimension culturelle. Le r\xe9sultat est une r\xe9partition fid\xe8le aux travaux de Pierre Bourdieu sur l\u2019espace social \xe0 l\u2019\xe9chelle individuelle : plus les communes sont form\xe9es, plus elles sont ais\xe9es, mais surtout, les pratiques majoritaires des communes, telles que le vote, diff\xe8rent en fonction de leur positionnement suivant des logiques collectives.","Le r\xe9sultat : un graphique")
+B.a9_=new A.xs("PosiSocio a pour objectif, dans un premier temps, d\u2019analyser les communes en tant qu\u2019entit\xe9s, et de les comparer entre elles afin de faire ressortir des tendances. Ces tendances peuvent \xe9galement nous renseigner sur certains m\xe9canismes sociaux \xe0 l\u2019\xe9chelle des individus : ce qui s\u2019observe dans une commune r\xe9sulte de l\u2019agr\xe9gation des pratiques des personnes qui y vivent. Une ville plut\xf4t ais\xe9e peut ainsi pr\xe9senter des tendances associ\xe9es \xe0 une population plus favoris\xe9e. Attention, ce n\u2019est pas une v\xe9rit\xe9 absolue : m\xeame dans une commune ais\xe9e, des personnes en situation de pr\xe9carit\xe9 vivent et agissent au quotidien.","Du macro au micro ?")
+B.a8S=new A.xs("Maintenant, c\u2019est \xe0 vous de vous approprier l\u2019application. Explorez ce nouvel espace, posez-vous des questions et restez curieux.","\xc0 vous !")
+B.v8=s([B.a9i,B.a8Y,B.a9_,B.a8S],A.a9("u<+text,title(o,o)>"))
 B.WO=s([280,256,256,256,40],t.t)
-B.v9=s([62,62,30,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,588,588,588,588,588,588,588,588,1680,1680,20499,22547,24595,26643,1776,1776,1808,1808,-24557,-22509,-20461,-18413,1904,1904,1936,1936,-16365,-14317,782,782,782,782,814,814,814,814,-12269,-10221,10257,10257,12305,12305,14353,14353,16403,18451,1712,1712,1744,1744,28691,30739,-32749,-30701,-28653,-26605,2061,2061,2061,2061,2061,2061,2061,2061,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,750,750,750,750,1616,1616,1648,1648,1424,1424,1456,1456,1488,1488,1520,1520,1840,1840,1872,1872,1968,1968,8209,8209,524,524,524,524,524,524,524,524,556,556,556,556,556,556,556,556,1552,1552,1584,1584,2000,2000,2032,2032,976,976,1008,1008,1040,1040,1072,1072,1296,1296,1328,1328,718,718,718,718,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,490,490,490,490,490,490,490,490,490,490,490,490,490,490,490,490,4113,4113,6161,6161,848,848,880,880,912,912,944,944,622,622,622,622,654,654,654,654,1104,1104,1136,1136,1168,1168,1200,1200,1232,1232,1264,1264,686,686,686,686,1360,1360,1392,1392,12,12,12,12,12,12,12,12,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390],t.t)
+B.va=s([62,62,30,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,3225,588,588,588,588,588,588,588,588,1680,1680,20499,22547,24595,26643,1776,1776,1808,1808,-24557,-22509,-20461,-18413,1904,1904,1936,1936,-16365,-14317,782,782,782,782,814,814,814,814,-12269,-10221,10257,10257,12305,12305,14353,14353,16403,18451,1712,1712,1744,1744,28691,30739,-32749,-30701,-28653,-26605,2061,2061,2061,2061,2061,2061,2061,2061,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,424,750,750,750,750,1616,1616,1648,1648,1424,1424,1456,1456,1488,1488,1520,1520,1840,1840,1872,1872,1968,1968,8209,8209,524,524,524,524,524,524,524,524,556,556,556,556,556,556,556,556,1552,1552,1584,1584,2000,2000,2032,2032,976,976,1008,1008,1040,1040,1072,1072,1296,1296,1328,1328,718,718,718,718,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,456,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,326,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,358,490,490,490,490,490,490,490,490,490,490,490,490,490,490,490,490,4113,4113,6161,6161,848,848,880,880,912,912,944,944,622,622,622,622,654,654,654,654,1104,1104,1136,1136,1168,1168,1200,1200,1232,1232,1264,1264,686,686,686,686,1360,1360,1392,1392,12,12,12,12,12,12,12,12,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390,390],t.t)
 B.nZ=s([4,5,6,7,8,9,10,10,11,12,13,14,15,16,17,17,18,19,20,20,21,21,22,22,23,23,24,25,25,26,27,28,29,30,31,32,33,34,35,36,37,37,38,39,40,41,42,43,44,45,46,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,76,77,78,79,80,81,82,83,84,85,86,87,88,89,91,93,95,96,98,100,101,102,104,106,108,110,112,114,116,118,122,124,126,128,130,132,134,136,138,140,143,145,148,151,154,157],t.t)
 B.WX=s(["age_0_14","age_15_29","age_30_44","age_45_59","age_60_74","age_75_plus","men","women"],t.s)
 B.OJ=new A.hd("0\u201314 ans",0,"age0to14")
@@ -132137,14 +132142,14 @@ B.OI=new A.hd("60\u201374 ans",4,"age60to74")
 B.OM=new A.hd("75 ans et +",5,"age75plus")
 B.hS=s([B.OJ,B.OK,B.OH,B.OL,B.OI,B.OM,B.tm,B.mX],A.a9("u<hd>"))
 B.X_=s([24,7,23,25,40,6,39,41,22,26,38,42,56,5,55,57,21,27,54,58,37,43,72,4,71,73,20,28,53,59,70,74,36,44,88,69,75,52,60,3,87,89,19,29,86,90,35,45,68,76,85,91,51,61,104,2,103,105,18,30,102,106,34,46,84,92,67,77,101,107,50,62,120,1,119,121,83,93,17,31,100,108,66,78,118,122,33,47,117,123,49,63,99,109,82,94,0,116,124,65,79,16,32,98,110,48,115,125,81,95,64,114,126,97,111,80,113,127,96,112],t.t)
-B.va=s([37,194,165,194,177,195,171,10],t.t)
+B.vb=s([37,194,165,194,177,195,171,10],t.t)
 B.o_=s([4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,119,122,125,128,131,134,137,140,143,146,149,152,155,158,161,164,167,170,173,177,181,185,189,193,197,201,205,209,213,217,221,225,229,234,239,245,249,254,259,264,269,274,279,284],t.t)
 B.c5=new A.lS(0,"label")
 B.bK=new A.lS(1,"avatar")
 B.d8=new A.lS(2,"deleteIcon")
 B.X4=s([B.c5,B.bK,B.d8],A.a9("u<lS>"))
 B.X5=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
-B.vb=s([0,1,2,3,4,5,6,7,8,8,9,9,10,10,11,11,12,12,12,12,13,13,13,13,14,14,14,14,15,15,15,15,16,16,16,16,16,16,16,16,17,17,17,17,17,17,17,17,18,18,18,18,18,18,18,18,19,19,19,19,19,19,19,19,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,28],t.t)
+B.vc=s([0,1,2,3,4,5,6,7,8,8,9,9,10,10,11,11,12,12,12,12,13,13,13,13,14,14,14,14,15,15,15,15,16,16,16,16,16,16,16,16,17,17,17,17,17,17,17,17,18,18,18,18,18,18,18,18,19,19,19,19,19,19,19,19,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,28],t.t)
 B.dL=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
 B.Xd=s([B.tR,B.nC,B.nD],A.a9("u<ut>"))
 B.k6=s([0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13],t.t)
@@ -132167,8 +132172,8 @@ B.qO=new A.cS(2,null,B.aiB,t.lM)
 B.XF=s([B.qN,B.qM,B.qO],t.OV)
 B.XJ=s([254,253,251,247,239,223,191,127],t.t)
 B.k8=s([12,8,140,8,76,8,204,8,44,8,172,8,108,8,236,8,28,8,156,8,92,8,220,8,60,8,188,8,124,8,252,8,2,8,130,8,66,8,194,8,34,8,162,8,98,8,226,8,18,8,146,8,82,8,210,8,50,8,178,8,114,8,242,8,10,8,138,8,74,8,202,8,42,8,170,8,106,8,234,8,26,8,154,8,90,8,218,8,58,8,186,8,122,8,250,8,6,8,134,8,70,8,198,8,38,8,166,8,102,8,230,8,22,8,150,8,86,8,214,8,54,8,182,8,118,8,246,8,14,8,142,8,78,8,206,8,46,8,174,8,110,8,238,8,30,8,158,8,94,8,222,8,62,8,190,8,126,8,254,8,1,8,129,8,65,8,193,8,33,8,161,8,97,8,225,8,17,8,145,8,81,8,209,8,49,8,177,8,113,8,241,8,9,8,137,8,73,8,201,8,41,8,169,8,105,8,233,8,25,8,153,8,89,8,217,8,57,8,185,8,121,8,249,8,5,8,133,8,69,8,197,8,37,8,165,8,101,8,229,8,21,8,149,8,85,8,213,8,53,8,181,8,117,8,245,8,13,8,141,8,77,8,205,8,45,8,173,8,109,8,237,8,29,8,157,8,93,8,221,8,61,8,189,8,125,8,253,8,19,9,275,9,147,9,403,9,83,9,339,9,211,9,467,9,51,9,307,9,179,9,435,9,115,9,371,9,243,9,499,9,11,9,267,9,139,9,395,9,75,9,331,9,203,9,459,9,43,9,299,9,171,9,427,9,107,9,363,9,235,9,491,9,27,9,283,9,155,9,411,9,91,9,347,9,219,9,475,9,59,9,315,9,187,9,443,9,123,9,379,9,251,9,507,9,7,9,263,9,135,9,391,9,71,9,327,9,199,9,455,9,39,9,295,9,167,9,423,9,103,9,359,9,231,9,487,9,23,9,279,9,151,9,407,9,87,9,343,9,215,9,471,9,55,9,311,9,183,9,439,9,119,9,375,9,247,9,503,9,15,9,271,9,143,9,399,9,79,9,335,9,207,9,463,9,47,9,303,9,175,9,431,9,111,9,367,9,239,9,495,9,31,9,287,9,159,9,415,9,95,9,351,9,223,9,479,9,63,9,319,9,191,9,447,9,127,9,383,9,255,9,511,9,0,7,64,7,32,7,96,7,16,7,80,7,48,7,112,7,8,7,72,7,40,7,104,7,24,7,88,7,56,7,120,7,4,7,68,7,36,7,100,7,20,7,84,7,52,7,116,7,3,8,131,8,67,8,195,8,35,8,163,8,99,8,227,8],t.t)
-B.vc=s([A.bpR(),A.bpJ(),A.bpY(),A.bpW(),A.bpT(),A.bpS(),A.bpU()],t.ox)
-B.vd=s([0,5,16,5,8,5,24,5,4,5,20,5,12,5,28,5,2,5,18,5,10,5,26,5,6,5,22,5,14,5,30,5,1,5,17,5,9,5,25,5,5,5,21,5,13,5,29,5,3,5,19,5,11,5,27,5,7,5,23,5],t.t)
+B.vd=s([A.bpR(),A.bpJ(),A.bpY(),A.bpW(),A.bpT(),A.bpS(),A.bpU()],t.ox)
+B.ve=s([0,5,16,5,8,5,24,5,4,5,20,5,12,5,28,5,2,5,18,5,10,5,26,5,6,5,22,5,14,5,30,5,1,5,17,5,9,5,25,5,5,5,21,5,13,5,29,5,3,5,19,5,11,5,27,5,7,5,23,5],t.t)
 B.bn=new A.fL(0,"icon")
 B.bL=new A.fL(1,"input")
 B.aT=new A.fL(2,"label")
@@ -132183,16 +132188,16 @@ B.e2=new A.fL(10,"container")
 B.XL=s([B.bn,B.bL,B.aT,B.bS,B.bT,B.bU,B.aK,B.bz,B.cQ,B.cR,B.e2],A.a9("u<fL>"))
 B.a1R=new A.vg("en",null,"US")
 B.o0=s([B.a1R],t.ss)
-B.vf=s([B.r,B.uB,B.az,B.al,B.bE,B.c9,B.uF,B.fx,B.uG,B.uH,B.uC,B.uD,B.uE],A.a9("u<hh>"))
+B.vg=s([B.r,B.uB,B.az,B.al,B.bE,B.c9,B.uF,B.fx,B.uG,B.uH,B.uC,B.uD,B.uE],A.a9("u<hh>"))
 B.XM=s([B.oq,B.i7],A.a9("u<kl>"))
-B.vg=s([0,41,61,101,131,181,251,301,360],t.n)
+B.vh=s([0,41,61,101,131,181,251,301,360],t.n)
 B.alN=new A.pa(0,0)
 B.alS=new A.pa(1,0.05)
 B.alQ=new A.pa(3,0.08)
 B.alR=new A.pa(6,0.11)
 B.alP=new A.pa(8,0.12)
 B.alO=new A.pa(12,0.14)
-B.vh=s([B.alN,B.alS,B.alQ,B.alR,B.alP,B.alO],A.a9("u<pa>"))
+B.vi=s([B.alN,B.alS,B.alQ,B.alR,B.alP,B.alO],A.a9("u<pa>"))
 B.pT=new A.f6(0,"whiteIsZero")
 B.ajy=new A.f6(1,"blackIsZero")
 B.ajF=new A.f6(2,"rgb")
@@ -132211,7 +132216,7 @@ B.ajD=new A.f6(14,"linearRaw")
 B.ajE=new A.f6(15,"depth")
 B.pU=new A.f6(16,"unknown")
 B.XT=s([B.pT,B.ajy,B.ajF,B.pV,B.ajG,B.H5,B.ajH,B.ajI,B.ajJ,B.ajK,B.ajz,B.ajA,B.ajB,B.ajC,B.ajD,B.ajE,B.pU],A.a9("u<f6>"))
-B.vj=s([0,21,51,121,151,191,271,321,360],t.n)
+B.vk=s([0,21,51,121,151,191,271,321,360],t.n)
 B.EP=new A.Aj(0,"source")
 B.EQ=new A.Aj(1,"over")
 B.Ya=s([B.EP,B.EQ],A.a9("u<Aj>"))
@@ -132221,12 +132226,12 @@ B.aj=new A.rE(2,"int")
 B.iM=new A.rE(3,"float")
 B.Yd=s([B.ajq,B.H3,B.aj,B.iM],A.a9("u<rE>"))
 B.Yg=s([17,18,0,1,2,3,4,5,16,6,7,8,9,10,11,12,13,14,15],t.t)
-B.vl=s([-0.0,1,-1,2,-2,3,4,6,-3,5,-4,-5,-6,7,-7,8,-8,-9],t.t)
+B.vm=s([-0.0,1,-1,2,-2,3,4,6,-3,5,-4,-5,-6,7,-7,8,-8,-9],t.t)
 B.a8T=new A.a_(B.cD,"2012 \xb7 1er tour")
 B.a9c=new A.a_(B.c8,"2017 \xb7 1er tour")
 B.a9o=new A.a_(B.bq,"2022 \xb7 1er tour")
-B.a8P=new A.a_(B.cj,"2022 \xb7 2e tour")
-B.k9=s([B.a8T,B.a9c,B.a9o,B.a8P],t.cG)
+B.a8O=new A.a_(B.cj,"2022 \xb7 2e tour")
+B.k9=s([B.a8T,B.a9c,B.a9o,B.a8O],t.cG)
 B.Iz=new A.Ed(2,"outer")
 B.rI=new A.v(0.09803921568627451,0,0,0,B.h)
 B.i=new A.e(0,0)
@@ -132257,7 +132262,7 @@ B.Qu=new A.ka(6,"b44")
 B.Qv=new A.ka(7,"b44a")
 B.YF=s([B.tS,B.Qp,B.Qq,B.Qr,B.Qs,B.Qt,B.Qu,B.Qv],A.a9("u<ka>"))
 B.rg=new A.fe(1,"highest")
-B.vm=s([B.f7,B.rg],A.a9("u<fe>"))
+B.vn=s([B.f7,B.rg],A.a9("u<fe>"))
 B.ap=new A.Bn(0,"upstream")
 B.YI=s([B.ap,B.l],A.a9("u<Bn>"))
 B.aB=new A.ry(0,"rtl")
@@ -132416,29 +132421,29 @@ B.Ut=s([3,5,3,5],t.t)
 B.uX=s([0,8,0,8],t.t)
 B.v2=s([4,4,4,4],t.t)
 B.V0=s([4,4,0,0],t.t)
-B.vn=s([B.nY,B.Vs,B.Ut,B.uX,B.nY,B.v2,B.V0,B.uX],t.q)
+B.vo=s([B.nY,B.Vs,B.Ut,B.uX,B.nY,B.v2,B.V0,B.uX],t.q)
 B.ZD=s([0,2,3,4,5],t.t)
-B.vo=s([80,88,23,71,30,30,62,62,4,4,4,4,4,4,4,4,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,51,51,51,51,51,51,51,51,51,51,51,51,51,51,51,51,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41],t.t)
+B.vp=s([80,88,23,71,30,30,62,62,4,4,4,4,4,4,4,4,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,35,51,51,51,51,51,51,51,51,51,51,51,51,51,51,51,51,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41],t.t)
 B.ZN=s([35,30,20,25,30,35,30,25,25],t.n)
 B.kb=s([0,1,4,5,16,17,20,21,64,65,68,69,80,81,84,85,256,257,260,261,272,273,276,277,320,321,324,325,336,337,340,341,1024,1025,1028,1029,1040,1041,1044,1045,1088,1089,1092,1093,1104,1105,1108,1109,1280,1281,1284,1285,1296,1297,1300,1301,1344,1345,1348,1349,1360,1361,1364,1365,4096,4097,4100,4101,4112,4113,4116,4117,4160,4161,4164,4165,4176,4177,4180,4181,4352,4353,4356,4357,4368,4369,4372,4373,4416,4417,4420,4421,4432,4433,4436,4437,5120,5121,5124,5125,5136,5137,5140,5141,5184,5185,5188,5189,5200,5201,5204,5205,5376,5377,5380,5381,5392,5393,5396,5397,5440,5441,5444,5445,5456,5457,5460,5461,16384,16385,16388,16389,16400,16401,16404,16405,16448,16449,16452,16453,16464,16465,16468,16469,16640,16641,16644,16645,16656,16657,16660,16661,16704,16705,16708,16709,16720,16721,16724,16725,17408,17409,17412,17413,17424,17425,17428,17429,17472,17473,17476,17477,17488,17489,17492,17493,17664,17665,17668,17669,17680,17681,17684,17685,17728,17729,17732,17733,17744,17745,17748,17749,20480,20481,20484,20485,20496,20497,20500,20501,20544,20545,20548,20549,20560,20561,20564,20565,20736,20737,20740,20741,20752,20753,20756,20757,20800,20801,20804,20805,20816,20817,20820,20821,21504,21505,21508,21509,21520,21521,21524,21525,21568,21569,21572,21573,21584,21585,21588,21589,21760,21761,21764,21765,21776,21777,21780,21781,21824,21825,21828,21829,21840,21841,21844,21845],t.t)
-B.vp=s([127,127,191,127,159,191,223,127,143,159,175,191,207,223,239,127,135,143,151,159,167,175,183,191,199,207,215,223,231,239,247,127,131,135,139,143,147,151,155,159,163,167,171,175,179,183,187,191,195,199,203,207,211,215,219,223,227,231,235,239,243,247,251,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155,157,159,161,163,165,167,169,171,173,175,177,179,181,183,185,187,189,191,193,195,197,199,201,203,205,207,209,211,213,215,217,219,221,223,225,227,229,231,233,235,237,239,241,243,245,247,249,251,253,127],t.t)
-B.vq=s([7,6,6,5,5,5,5,4,4,4,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0],t.t)
+B.vq=s([127,127,191,127,159,191,223,127,143,159,175,191,207,223,239,127,135,143,151,159,167,175,183,191,199,207,215,223,231,239,247,127,131,135,139,143,147,151,155,159,163,167,171,175,179,183,187,191,195,199,203,207,211,215,219,223,227,231,235,239,243,247,251,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155,157,159,161,163,165,167,169,171,173,175,177,179,181,183,185,187,189,191,193,195,197,199,201,203,205,207,209,211,213,215,217,219,221,223,225,227,229,231,233,235,237,239,241,243,245,247,249,251,253,127],t.t)
+B.vr=s([7,6,6,5,5,5,5,4,4,4,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0],t.t)
 B.kc=s([28679,28679,31752,-32759,-31735,-30711,-29687,-28663,29703,29703,30727,30727,-27639,-26615,-25591,-24567],t.t)
 B.a_0=s(["click","scroll"],t.s)
 B.K8=new A.py()
 B.kQ=new A.Jy(1,"page")
 B.kR=new A.h1(B.bW,B.kQ)
 B.a_3=s([B.K8,B.kR],A.a9("u<bf>"))
-B.vr=s([6430,6400,6400,6400,3225,3225,3225,3225,944,944,944,944,976,976,976,976,1456,1456,1456,1456,1488,1488,1488,1488,718,718,718,718,718,718,718,718,750,750,750,750,750,750,750,750,1520,1520,1520,1520,1552,1552,1552,1552,428,428,428,428,428,428,428,428,428,428,428,428,428,428,428,428,654,654,654,654,654,654,654,654,1072,1072,1072,1072,1104,1104,1104,1104,1136,1136,1136,1136,1168,1168,1168,1168,1200,1200,1200,1200,1232,1232,1232,1232,622,622,622,622,622,622,622,622,1008,1008,1008,1008,1040,1040,1040,1040,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,396,396,396,396,396,396,396,396,396,396,396,396,396,396,396,396,1712,1712,1712,1712,1744,1744,1744,1744,846,846,846,846,846,846,846,846,1264,1264,1264,1264,1296,1296,1296,1296,1328,1328,1328,1328,1360,1360,1360,1360,1392,1392,1392,1392,1424,1424,1424,1424,686,686,686,686,686,686,686,686,910,910,910,910,910,910,910,910,1968,1968,1968,1968,2000,2000,2000,2000,2032,2032,2032,2032,16,16,16,16,10257,10257,10257,10257,12305,12305,12305,12305,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,878,878,878,878,878,878,878,878,1904,1904,1904,1904,1936,1936,1936,1936,-18413,-18413,-16365,-16365,-14317,-14317,-10221,-10221,590,590,590,590,590,590,590,590,782,782,782,782,782,782,782,782,1584,1584,1584,1584,1616,1616,1616,1616,1648,1648,1648,1648,1680,1680,1680,1680,814,814,814,814,814,814,814,814,1776,1776,1776,1776,1808,1808,1808,1808,1840,1840,1840,1840,1872,1872,1872,1872,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,14353,14353,14353,14353,16401,16401,16401,16401,22547,22547,24595,24595,20497,20497,20497,20497,18449,18449,18449,18449,26643,26643,28691,28691,30739,30739,-32749,-32749,-30701,-30701,-28653,-28653,-26605,-26605,-24557,-24557,-22509,-22509,-20461,-20461,8207,8207,8207,8207,8207,8207,8207,8207,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,524,524,524,524,524,524,524,524,524,524,524,524,524,524,524,524,556,556,556,556,556,556,556,556,556,556,556,556,556,556,556,556,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,460,460,460,460,460,460,460,460,460,460,460,460,460,460,460,460,492,492,492,492,492,492,492,492,492,492,492,492,492,492,492,492,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232],t.t)
+B.vs=s([6430,6400,6400,6400,3225,3225,3225,3225,944,944,944,944,976,976,976,976,1456,1456,1456,1456,1488,1488,1488,1488,718,718,718,718,718,718,718,718,750,750,750,750,750,750,750,750,1520,1520,1520,1520,1552,1552,1552,1552,428,428,428,428,428,428,428,428,428,428,428,428,428,428,428,428,654,654,654,654,654,654,654,654,1072,1072,1072,1072,1104,1104,1104,1104,1136,1136,1136,1136,1168,1168,1168,1168,1200,1200,1200,1200,1232,1232,1232,1232,622,622,622,622,622,622,622,622,1008,1008,1008,1008,1040,1040,1040,1040,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,396,396,396,396,396,396,396,396,396,396,396,396,396,396,396,396,1712,1712,1712,1712,1744,1744,1744,1744,846,846,846,846,846,846,846,846,1264,1264,1264,1264,1296,1296,1296,1296,1328,1328,1328,1328,1360,1360,1360,1360,1392,1392,1392,1392,1424,1424,1424,1424,686,686,686,686,686,686,686,686,910,910,910,910,910,910,910,910,1968,1968,1968,1968,2000,2000,2000,2000,2032,2032,2032,2032,16,16,16,16,10257,10257,10257,10257,12305,12305,12305,12305,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,330,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,362,878,878,878,878,878,878,878,878,1904,1904,1904,1904,1936,1936,1936,1936,-18413,-18413,-16365,-16365,-14317,-14317,-10221,-10221,590,590,590,590,590,590,590,590,782,782,782,782,782,782,782,782,1584,1584,1584,1584,1616,1616,1616,1616,1648,1648,1648,1648,1680,1680,1680,1680,814,814,814,814,814,814,814,814,1776,1776,1776,1776,1808,1808,1808,1808,1840,1840,1840,1840,1872,1872,1872,1872,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,6157,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,-12275,14353,14353,14353,14353,16401,16401,16401,16401,22547,22547,24595,24595,20497,20497,20497,20497,18449,18449,18449,18449,26643,26643,28691,28691,30739,30739,-32749,-32749,-30701,-30701,-28653,-28653,-26605,-26605,-24557,-24557,-22509,-22509,-20461,-20461,8207,8207,8207,8207,8207,8207,8207,8207,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,4107,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,266,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,298,524,524,524,524,524,524,524,524,524,524,524,524,524,524,524,524,556,556,556,556,556,556,556,556,556,556,556,556,556,556,556,556,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,136,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,460,460,460,460,460,460,460,460,460,460,460,460,460,460,460,460,492,492,492,492,492,492,492,492,492,492,492,492,492,492,492,492,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,2059,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232,232],t.t)
 B.a_z=s([],t.QP)
-B.vs=s([],t.Q)
+B.vt=s([],t.Q)
 B.a_r=s([],A.a9("u<bqo>"))
 B.anz=s([],t.Pj)
 B.a_v=s([],t.Bl)
 B.a_u=s([],t.iC)
 B.a_c=s([],t.DZ)
 B.a_h=s([],t.Ug)
-B.vt=s([],A.a9("u<bqu>"))
+B.vu=s([],A.a9("u<bqu>"))
 B.a_n=s([],t.aa)
 B.a_g=s([],t.E)
 B.a_w=s([],A.a9("u<uA>"))
@@ -132451,7 +132456,7 @@ B.a_t=s([],t.H7)
 B.a_m=s([],t.WX)
 B.a_s=s([],A.a9("u<br3>"))
 B.kd=s([],t.sD)
-B.vu=s([],t.tc)
+B.vv=s([],t.tc)
 B.ke=s([],t.jl)
 B.o5=s([],t.yv)
 B.a_d=s([],t.wi)
@@ -132470,18 +132475,13 @@ B.a_b=s([],t.t)
 B.bY=s([],t.ee)
 B.a_A=s([],t.XS)
 B.anB=s([],A.a9("u<+color,label(v,o)>"))
-B.vv=s([0,1,2,3,6,4,5,6,6,6,6,6,6,6,6,7,0],t.t)
+B.vw=s([0,1,2,3,6,4,5,6,6,6,6,6,6,6,6,7,0],t.t)
 B.a7Y=new A.oh(0,"none")
 B.a7Z=new A.oh(1,"sub")
 B.a8_=new A.oh(2,"up")
 B.a80=new A.oh(3,"average")
 B.a81=new A.oh(4,"paeth")
-B.vw=s([B.a7Y,B.a7Z,B.a8_,B.a80,B.a81],A.a9("u<oh>"))
-B.a9i=new A.xs("L\u2019application est n\xe9e d\u2019une curiosit\xe9 sociologique : les communes se positionnent-elles dans un espace social selon des logiques comparables \xe0 celles \xe9tudi\xe9es par Pierre Bourdieu \xe0 l\u2019\xe9chelle des individus ? Ce sociologue a \xe9tudi\xe9 la fa\xe7on dont ce qui nous rapproche et nous distingue fa\xe7onne nos pratiques. Il a d\xe9montr\xe9 que chaque individu occupe une position dans un \xab espace \xbb selon ses caract\xe9ristiques \xe9conomiques et culturelles, souvent h\xe9rit\xe9es.","L\u2019origine de PosiSocio")
-B.a8Z=new A.xs("Pour explorer cette question, nous avons construit des indicateurs \xe9conomiques et culturels afin d\u2019attribuer un score aux communes et de les positionner. Nous avons mobilis\xe9 les donn\xe9es du recensement de la population et d\u2019autres bases de l\u2019Insee, puis plac\xe9 chaque commune sur un graphique : l\u2019axe horizontal repr\xe9sente la dimension \xe9conomique et l\u2019axe vertical la dimension culturelle. Le r\xe9sultat est une r\xe9partition fid\xe8le aux travaux de Pierre Bourdieu sur l\u2019espace social \xe0 l\u2019\xe9chelle individuelle : plus les communes sont form\xe9es, plus elles sont ais\xe9es, mais surtout, les pratiques majoritaires des communes, telles que le vote, diff\xe8rent en fonction de leur positionnement suivant des logiques collectives.","Le r\xe9sultat : un graphique")
-B.a8B=new A.xs("Nous posons un postulat : les tendances observ\xe9es \xe0 l\u2019\xe9chelle des communes peuvent nous renseigner sur certaines tendances \xe0 l\u2019\xe9chelle des individus. Ce qui s\u2019observe dans une commune r\xe9sulte de l\u2019agr\xe9gation des pratiques des personnes qui y vivent. Une commune plut\xf4t ais\xe9e peut ainsi pr\xe9senter des tendances associ\xe9es \xe0 une population plus favoris\xe9e. Mais ce n\u2019est pas une v\xe9rit\xe9 absolue : m\xeame dans une commune ais\xe9e, des personnes en situation de pr\xe9carit\xe9 vivent et agissent au quotidien.","Du macro au micro ?")
-B.a8U=new A.xs("PosiSocio a pour objectif, dans un premier temps, d\u2019analyser les communes en tant qu\u2019entit\xe9s, et de les comparer entre elles afin de faire ressortir des tendances. Ces tendances peuvent \xe9galement nous renseigner sur certains m\xe9canismes sociaux \xe0 l\u2019\xe9chelle des individus : ce qui s\u2019observe dans une commune r\xe9sulte de l\u2019agr\xe9gation des pratiques des personnes qui y vivent. Une ville plut\xf4t ais\xe9e peut ainsi pr\xe9senter des tendances associ\xe9es \xe0 une population plus favoris\xe9e. Attention, ce n\u2019est pas une v\xe9rit\xe9 absolue : m\xeame dans une commune ais\xe9e, des personnes en situation de pr\xe9carit\xe9 vivent et agissent au quotidien.","\xc0 vous !")
-B.vx=s([B.a9i,B.a8Z,B.a8B,B.a8U],A.a9("u<+text,title(o,o)>"))
+B.vx=s([B.a7Y,B.a7Z,B.a8_,B.a80,B.a81],A.a9("u<oh>"))
 B.kA=new A.e(0,2)
 B.Jt=new A.c0(0.75,B.a4,B.rI,B.kA,1.5)
 B.a0_=s([B.Jt],t.Q)
@@ -132491,11 +132491,11 @@ B.a70=new A.dd("/ImageB")
 B.a76=new A.dd("/ImageC")
 B.a02=s([B.a78,B.a79,B.a70,B.a76],A.a9("u<dd>"))
 B.dk=s([0,1996959894,3993919788,2567524794,124634137,1886057615,3915621685,2657392035,249268274,2044508324,3772115230,2547177864,162941995,2125561021,3887607047,2428444049,498536548,1789927666,4089016648,2227061214,450548861,1843258603,4107580753,2211677639,325883990,1684777152,4251122042,2321926636,335633487,1661365465,4195302755,2366115317,997073096,1281953886,3579855332,2724688242,1006888145,1258607687,3524101629,2768942443,901097722,1119000684,3686517206,2898065728,853044451,1172266101,3705015759,2882616665,651767980,1373503546,3369554304,3218104598,565507253,1454621731,3485111705,3099436303,671266974,1594198024,3322730930,2970347812,795835527,1483230225,3244367275,3060149565,1994146192,31158534,2563907772,4023717930,1907459465,112637215,2680153253,3904427059,2013776290,251722036,2517215374,3775830040,2137656763,141376813,2439277719,3865271297,1802195444,476864866,2238001368,4066508878,1812370925,453092731,2181625025,4111451223,1706088902,314042704,2344532202,4240017532,1658658271,366619977,2362670323,4224994405,1303535960,984961486,2747007092,3569037538,1256170817,1037604311,2765210733,3554079995,1131014506,879679996,2909243462,3663771856,1141124467,855842277,2852801631,3708648649,1342533948,654459306,3188396048,3373015174,1466479909,544179635,3110523913,3462522015,1591671054,702138776,2966460450,3352799412,1504918807,783551873,3082640443,3233442989,3988292384,2596254646,62317068,1957810842,3939845945,2647816111,81470997,1943803523,3814918930,2489596804,225274430,2053790376,3826175755,2466906013,167816743,2097651377,4027552580,2265490386,503444072,1762050814,4150417245,2154129355,426522225,1852507879,4275313526,2312317920,282753626,1742555852,4189708143,2394877945,397917763,1622183637,3604390888,2714866558,953729732,1340076626,3518719985,2797360999,1068828381,1219638859,3624741850,2936675148,906185462,1090812512,3747672003,2825379669,829329135,1181335161,3412177804,3160834842,628085408,1382605366,3423369109,3138078467,570562233,1426400815,3317316542,2998733608,733239954,1555261956,3268935591,3050360625,752459403,1541320221,2607071920,3965973030,1969922972,40735498,2617837225,3943577151,1913087877,83908371,2512341634,3803740692,2075208622,213261112,2463272603,3855990285,2094854071,198958881,2262029012,4057260610,1759359992,534414190,2176718541,4139329115,1873836001,414664567,2282248934,4279200368,1711684554,285281116,2405801727,4167216745,1634467795,376229701,2685067896,3608007406,1308918612,956543938,2808555105,3495958263,1231636301,1047427035,2932959818,3654703836,1088359270,936918e3,2847714899,3736837829,1202900863,817233897,3183342108,3401237130,1404277552,615818150,3134207493,3453421203,1423857449,601450431,3009837614,3294710456,1567103746,711928724,3020668471,3272380065,1510334235,755167117],t.t)
-B.a8N=new A.a_(1.5,"Tr\xe8s petits")
+B.a8M=new A.a_(1.5,"Tr\xe8s petits")
 B.a8x=new A.a_(2,"Petits")
 B.a8z=new A.a_(3,"Moyens")
 B.a8A=new A.a_(4,"Grands")
-B.a05=s([B.a8N,B.a8x,B.a8z,B.a8A],A.a9("u<+(q,o)>"))
+B.a05=s([B.a8M,B.a8x,B.a8z,B.a8A],A.a9("u<+(q,o)>"))
 B.anw=new A.b6(61703,"MaterialIcons",!1)
 B.amg=new A.j3("/",A.b6Z(),0,"home")
 B.amk=new A.j3("/application",A.bnj(),1,"application")
@@ -132522,9 +132522,9 @@ B.a16=s([255,246,254,255,255,255,255,255,255,255,255],t.t)
 B.a_1=s([239,253,254,255,255,255,255,255,255,255,255],t.t)
 B.vy=s([254,255,254,255,255,255,255,255,255,255,255],t.t)
 B.a0f=s([B.a16,B.a_1,B.vy],t.q)
-B.ve=s([255,248,254,255,255,255,255,255,255,255,255],t.t)
+B.vf=s([255,248,254,255,255,255,255,255,255,255,255],t.t)
 B.WT=s([251,255,254,255,255,255,255,255,255,255,255],t.t)
-B.Zq=s([B.ve,B.WT,B.cn],t.q)
+B.Zq=s([B.vf,B.WT,B.cn],t.q)
 B.nX=s([255,253,254,255,255,255,255,255,255,255,255],t.t)
 B.Zo=s([251,254,254,255,255,255,255,255,255,255,255],t.t)
 B.X3=s([B.nX,B.Zo,B.vy],t.q)
@@ -132542,7 +132542,7 @@ B.Wg=s([223,254,254,255,255,255,255,255,255,255,255],t.t)
 B.VQ=s([238,253,254,254,255,255,255,255,255,255,255],t.t)
 B.ZY=s([B.ob,B.Wg,B.VQ],t.q)
 B.XG=s([249,254,255,255,255,255,255,255,255,255,255],t.t)
-B.a13=s([B.ve,B.XG,B.cn],t.q)
+B.a13=s([B.vf,B.XG,B.cn],t.q)
 B.a0z=s([255,253,255,255,255,255,255,255,255,255,255],t.t)
 B.Zn=s([247,254,255,255,255,255,255,255,255,255,255],t.t)
 B.Zb=s([B.a0z,B.Zn,B.cn],t.q)
@@ -132551,8 +132551,8 @@ B.Up=s([B.nX,B.VL,B.cn],t.q)
 B.vF=s([255,254,254,255,255,255,255,255,255,255,255],t.t)
 B.VO=s([B.vF,B.vB,B.cn],t.q)
 B.ZW=s([255,254,253,255,255,255,255,255,255,255,255],t.t)
-B.vi=s([250,255,255,255,255,255,255,255,255,255,255],t.t)
-B.VK=s([B.ZW,B.vi,B.kf],t.q)
+B.vj=s([250,255,255,255,255,255,255,255,255,255,255],t.t)
+B.VK=s([B.ZW,B.vj,B.kf],t.q)
 B.UX=s([B.a0x,B.ZY,B.a13,B.Zb,B.Up,B.VO,B.VK,B.fA],t.wX)
 B.a_P=s([186,251,250,255,255,255,255,255,255,255,255],t.t)
 B.WN=s([234,251,244,254,255,255,255,255,255,255,255],t.t)
@@ -132591,7 +132591,7 @@ B.a1w=s([249,255,254,255,255,255,255,255,255,255,255],t.t)
 B.Xf=s([255,255,254,255,255,255,255,255,255,255,255],t.t)
 B.TY=s([B.VF,B.a1w,B.Xf],t.q)
 B.a1M=s([255,255,253,255,255,255,255,255,255,255,255],t.t)
-B.WS=s([B.a1M,B.vi,B.cn],t.q)
+B.WS=s([B.a1M,B.vj,B.cn],t.q)
 B.VI=s([B.Y7,B.a0E,B.Zy,B.W7,B.a01,B.TY,B.WS,B.vG],t.wX)
 B.a0r=s([B.Xp,B.UX,B.UV,B.VI],t.B1)
 B.IA=new A.fS(1,"rle8")
@@ -132762,19 +132762,19 @@ B.a1G=s([B.nJ,B.QF,B.QG,B.B,B.aI,B.jS,B.aO,B.QH,B.u9],A.a9("u<iC>"))
 B.kk=s([0,1,8,16,9,2,3,10,17,24,32,25,18,11,4,5,12,19,26,33,40,48,41,34,27,20,13,6,7,14,21,28,35,42,49,56,57,50,43,36,29,22,15,23,30,37,44,51,58,59,52,45,38,31,39,46,53,60,61,54,47,55,62,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63],t.t)
 B.a1K=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
 B.a91=new A.a_(0.7078,8.3194)
-B.a8L=new A.a_(0.7895,2.4523)
+B.a8K=new A.a_(0.7895,2.4523)
 B.a9n=new A.a_(0.8379,1.8528)
-B.a8D=new A.a_(0.8701,1.6891)
-B.a8W=new A.a_(0.8932,1.5806)
-B.a8G=new A.a_(0.9107,1.5043)
-B.a8K=new A.a_(0.9244,1.447)
-B.a8I=new A.a_(0.9355,1.4037)
-B.a8X=new A.a_(0.9448,1.3701)
+B.a8C=new A.a_(0.8701,1.6891)
+B.a8V=new A.a_(0.8932,1.5806)
+B.a8F=new A.a_(0.9107,1.5043)
+B.a8J=new A.a_(0.9244,1.447)
+B.a8H=new A.a_(0.9355,1.4037)
+B.a8W=new A.a_(0.9448,1.3701)
 B.a8v=new A.a_(0.9526,1.3431)
-B.a8Q=new A.a_(0.9594,1.3212)
-B.a8Y=new A.a_(0.9653,1.3032)
+B.a8P=new A.a_(0.9594,1.3212)
+B.a8X=new A.a_(0.9653,1.3032)
 B.a99=new A.a_(0.9705,1.288)
-B.vK=s([B.a91,B.a8L,B.a9n,B.a8D,B.a8W,B.a8G,B.a8K,B.a8I,B.a8X,B.a8v,B.a8Q,B.a8Y,B.a99],t.UO)
+B.vK=s([B.a91,B.a8K,B.a9n,B.a8C,B.a8V,B.a8F,B.a8J,B.a8H,B.a8W,B.a8v,B.a8P,B.a8X,B.a99],t.UO)
 B.Uh=s([2,6,2,6],t.t)
 B.VG=s([6,2,6,2],t.t)
 B.Uf=s([2,2,6,6],t.t)
@@ -132974,7 +132974,7 @@ B.a4E=new A.e(0,24)
 B.JI=new A.c0(3,B.a4,B.cW,B.a4E,38)
 B.JB=new A.c0(8,B.a4,B.cB,B.B1,46)
 B.Yk=s([B.Jo,B.JI,B.JB],t.Q)
-B.a3l=new A.c7([0,B.vs,1,B.a0D,2,B.We,3,B.a03,4,B.Um,6,B.WP,8,B.UY,9,B.Vx,12,B.Xv,16,B.Xs,24,B.Yk],A.a9("c7<m,I<c0>>"))
+B.a3l=new A.c7([0,B.vt,1,B.a0D,2,B.We,3,B.a03,4,B.Um,6,B.WP,8,B.UY,9,B.Vx,12,B.Xv,16,B.Xs,24,B.Yk],A.a9("c7<m,I<c0>>"))
 B.pk=new A.at(B.cH,!1,!1,!0,!1,B.u)
 B.cI=new A.j(4294968066)
 B.ph=new A.at(B.cI,!1,!1,!0,!1,B.u)
@@ -133618,9 +133618,9 @@ B.o1=s(["Noto Sans TC"],t.s)
 B.Ze=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.Vo=s(["Noto Sans JP"],t.s)
 B.Uk=s(["Noto Sans KR"],t.s)
-B.vk=s(["Noto Sans SC"],t.s)
+B.vl=s(["Noto Sans SC"],t.s)
 B.a1x=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.ky=new A.bM(B.a4l,[B.o1,B.o1,B.o1,B.Ze,B.Vo,B.Uk,B.vk,B.vk,B.a1x],t.VJ)
+B.ky=new A.bM(B.a4l,[B.o1,B.o1,B.o1,B.Ze,B.Vo,B.Uk,B.vl,B.vl,B.a1x],t.VJ)
 B.a4g={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.DW=new A.E(458907)
 B.DC=new A.E(458873)
@@ -134183,10 +134183,10 @@ B.F6=new A.a_(0,0)
 B.a8u=new A.a_(0,!0)
 B.ct=new A.Bt(2,"collapsed")
 B.a8w=new A.a_(B.ct,B.ct)
-B.a8S=new A.a_(B.L,0)
+B.a8R=new A.a_(B.L,0)
 B.iK=new A.Bt(0,"left")
 B.iL=new A.Bt(1,"right")
-B.a9_=new A.a_(B.iK,B.iL)
+B.a8Z=new A.a_(B.iK,B.iL)
 B.a90=new A.a_(B.iz,B.iA)
 B.a92=new A.a_(B.iA,B.iz)
 B.a94=new A.a_(!1,!1)
@@ -135666,7 +135666,7 @@ q.sbM(B.LL)
 return q})
 s($,"bu1","b9A",()=>$.eB().hs("assets/data/departements_map.geojson").cw(new A.aRM(),t.Nq))
 s($,"bti","b97",()=>A.aY3(B.k8,B.uY,257,286,15))
-s($,"bth","b96",()=>A.aY3(B.vd,B.k6,0,30,15))
+s($,"bth","b96",()=>A.aY3(B.ve,B.k6,0,30,15))
 s($,"btg","b95",()=>A.aY3(null,B.Ui,0,19,7))
 s($,"bqU","b7F",()=>new A.O())
 s($,"bud","b9I",()=>A.avc(1,1,500))
